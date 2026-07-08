@@ -1,0 +1,1 @@
+document.querySelectorAll('.q').forEach(b=>b.onclick=()=>{let a=b.nextElementSibling;a.style.display=a.style.display==='block'?'none':'block';});

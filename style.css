@@ -1,0 +1,4 @@
+
+body{background:#111;color:#fff;font-family:Arial,sans-serif}.container{max-width:720px;margin:auto;padding:20px}
+h1,p{text-align:center}.item{background:#1d1d1d;border-radius:10px;margin:12px 0}.q{width:100%;background:none;border:none;color:#fff;padding:16px;text-align:left;font-size:17px;cursor:pointer}.a{display:none;padding:0 16px 16px;color:#ddd}
+.buttons{display:grid;gap:12px;margin-top:24px}.btn{text-decoration:none;padding:14px;border-radius:10px;text-align:center;font-weight:bold}.gold{background:#d4af37;color:#000}.blue{background:#2b7cff;color:#fff}.green{background:#28a745;color:#fff}
